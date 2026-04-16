@@ -1,0 +1,13 @@
+{
+  "name": "conversor-cambio-inteligente",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Conversor de moedas",
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}
